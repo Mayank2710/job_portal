@@ -26,6 +26,34 @@ const userSchema = new mongoose.Schema(
       enum: ["candidate", "recruiter"],
       required: true,
     },
+
+    profile: {
+      bio: {
+        type: String,
+        default: "",
+      },
+
+      skills: [
+        {
+          type: String,
+        },
+      ],
+
+      profilePhoto: {
+        type: String,
+        default: "",
+      },
+
+      resume: {
+        type: String,
+        default: "",
+      },
+
+      resumeOriginalName: {
+        type: String,
+        default: "",
+      },
+    },
   },
   {
     timestamps: true,
