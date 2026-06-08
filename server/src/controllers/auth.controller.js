@@ -7,7 +7,23 @@ const register = async (req, res) => {
   try {
     const { fullName, email, password, role } = req.body;
 
-    const existingUser = await User.findOne({ email });
+    if (!fullName || !email || !password || !role) {
+      return res.status(400).json({
+        success: false,
+        message: "fullName, email, password, and role are required",
+      });
+    }
+
+    if (!["candidate", "recruiter"].includes(role)) {
+      return res.status(400).json({
+        success: false,
+        message: "Role must be either candidate or recruiter",
+      });
+    }
+
+    const normalizedEmail = email.toLowerCase();
+
+    const existingUser = await User.findOne({ email: normalizedEmail });
 
     if (existingUser) {
       return res.status(400).json({
@@ -20,14 +36,26 @@ const register = async (req, res) => {
 
     const user = await User.create({
       fullName,
-      email,
+      email: normalizedEmail,
       password: hashedPassword,
       role,
     });
 
+    const token = jwt.sign(
+      {
+        userId: user._id,
+        role: user.role,
+      },
+      process.env.JWT_SECRET,
+      {
+        expiresIn: "7d",
+      }
+    );
+
     return res.status(201).json({
       success: true,
       message: "User registered successfully",
+      token,
       user: {
         _id: user._id,
         fullName: user.fullName,
@@ -47,7 +75,14 @@ const login = async (req, res) => {
   try {
     const { email, password } = req.body;
 
-    const user = await User.findOne({ email });
+    if (!email || !password) {
+      return res.status(400).json({
+        success: false,
+        message: "Email and password are required",
+      });
+    }
+
+    const user = await User.findOne({ email: email.toLowerCase() });
 
     if (!user) {
       return res.status(400).json({

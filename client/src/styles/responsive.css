@@ -1,0 +1,58 @@
+@media (max-width: 960px) {
+  .hero,
+  .grid-two,
+  .toolbar,
+  .detail-grid,
+  .compact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .site-header {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .site-nav,
+  .site-header__actions {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 640px) {
+  .page-content {
+    width: min(var(--max-width), calc(100% - 1rem));
+  }
+
+  .site-header {
+    padding: 1rem;
+  }
+
+  .hero h1,
+  .page-heading h1,
+  .auth-card h1,
+  .detail-hero h1,
+  .state-card h1 {
+    font-size: 2rem;
+  }
+
+  .card,
+  .hero__panel,
+  .auth-card,
+  .state-card {
+    padding: 1.15rem;
+  }
+
+  .button {
+    width: 100%;
+  }
+
+  .hero__actions,
+  .split-row,
+  .job-card__meta,
+  .job-card__header,
+  .detail-hero__top {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

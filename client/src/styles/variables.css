@@ -1,0 +1,20 @@
+:root {
+  --color-bg: #f5efe4;
+  --color-surface: rgba(255, 251, 244, 0.82);
+  --color-surface-strong: #fffaf1;
+  --color-border: rgba(106, 72, 45, 0.12);
+  --color-text: #23180f;
+  --color-muted: #6b5d53;
+  --color-primary: #c85a2e;
+  --color-primary-dark: #8f3417;
+  --color-accent: #0f766e;
+  --color-success: #1b7f3b;
+  --color-danger: #b3261e;
+  --shadow-soft: 0 20px 45px rgba(74, 41, 20, 0.08);
+  --radius-lg: 28px;
+  --radius-md: 18px;
+  --radius-sm: 12px;
+  --font-display: "Avenir Next", "Segoe UI", sans-serif;
+  --font-body: "IBM Plex Sans", "Segoe UI", sans-serif;
+  --max-width: 1200px;
+}
