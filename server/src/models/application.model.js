@@ -31,9 +31,26 @@ const applicationSchema = new mongoose.Schema(
       default: "",
     },
 
+    resume: {
+      type: String,
+      default: "",
+    },
+
+    resumeOriginalName: {
+      type: String,
+      default: "",
+    },
+
     status: {
       type: String,
-      enum: ["applied", "reviewing", "shortlisted", "interview", "rejected", "hired"],
+      enum: [
+        "applied",
+        "reviewing",
+        "shortlisted",
+        "interview",
+        "rejected",
+        "hired",
+      ],
       default: "applied",
     },
   },
@@ -42,6 +59,17 @@ const applicationSchema = new mongoose.Schema(
   }
 );
 
-applicationSchema.index({ jobId: 1, applicant: 1 }, { unique: true });
+applicationSchema.index(
+  {
+    jobId: 1,
+    applicant: 1,
+  },
+  {
+    unique: true,
+  }
+);
 
-module.exports = mongoose.model("Application", applicationSchema);
+module.exports = mongoose.model(
+  "Application",
+  applicationSchema
+);
