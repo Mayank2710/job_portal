@@ -1,0 +1,402 @@
+[
+  {
+    "name": "Tata Consultancy Services",
+    "industry": "Information Technology",
+    "location": "Mumbai, Maharashtra",
+    "website": "https://www.tcs.com",
+    "logo": "",
+    "description": "Leading IT services and consulting company."
+  },
+  {
+    "name": "Infosys",
+    "industry": "Information Technology",
+    "location": "Bengaluru, Karnataka",
+    "website": "https://www.infosys.com",
+    "logo": "",
+    "description": "Global digital services and consulting company."
+  },
+  {
+    "name": "Wipro",
+    "industry": "Information Technology",
+    "location": "Bengaluru, Karnataka",
+    "website": "https://www.wipro.com",
+    "logo": "",
+    "description": "Technology services and business consulting."
+  },
+  {
+    "name": "HCL Technologies",
+    "industry": "Information Technology",
+    "location": "Noida, Uttar Pradesh",
+    "website": "https://www.hcltech.com",
+    "logo": "",
+    "description": "IT services and engineering solutions."
+  },
+  {
+    "name": "Tech Mahindra",
+    "industry": "Information Technology",
+    "location": "Pune, Maharashtra",
+    "website": "https://www.techmahindra.com",
+    "logo": "",
+    "description": "Digital transformation and IT services."
+  },
+  {
+    "name": "Google",
+    "industry": "Technology",
+    "location": "Mountain View, California",
+    "website": "https://www.google.com",
+    "logo": "",
+    "description": "Internet services and products company."
+  },
+  {
+    "name": "Microsoft",
+    "industry": "Technology",
+    "location": "Redmond, Washington",
+    "website": "https://www.microsoft.com",
+    "logo": "",
+    "description": "Software, cloud and AI solutions."
+  },
+  {
+    "name": "Amazon",
+    "industry": "E-Commerce",
+    "location": "Seattle, Washington",
+    "website": "https://www.amazon.com",
+    "logo": "",
+    "description": "Global e-commerce and cloud computing company."
+  },
+  {
+    "name": "Apple",
+    "industry": "Technology",
+    "location": "Cupertino, California",
+    "website": "https://www.apple.com",
+    "logo": "",
+    "description": "Consumer electronics and software company."
+  },
+  {
+    "name": "Meta",
+    "industry": "Technology",
+    "location": "Menlo Park, California",
+    "website": "https://www.meta.com",
+    "logo": "",
+    "description": "Social media and virtual reality company."
+  },
+  {
+    "name": "Netflix",
+    "industry": "Entertainment",
+    "location": "Los Gatos, California",
+    "website": "https://www.netflix.com",
+    "logo": "",
+    "description": "Streaming entertainment platform."
+  },
+  {
+    "name": "Adobe",
+    "industry": "Software",
+    "location": "San Jose, California",
+    "website": "https://www.adobe.com",
+    "logo": "",
+    "description": "Creative software solutions provider."
+  },
+  {
+    "name": "Oracle",
+    "industry": "Software",
+    "location": "Austin, Texas",
+    "website": "https://www.oracle.com",
+    "logo": "",
+    "description": "Database and enterprise software company."
+  },
+  {
+    "name": "IBM",
+    "industry": "Technology",
+    "location": "Armonk, New York",
+    "website": "https://www.ibm.com",
+    "logo": "",
+    "description": "Technology and consulting company."
+  },
+  {
+    "name": "Intel",
+    "industry": "Semiconductors",
+    "location": "Santa Clara, California",
+    "website": "https://www.intel.com",
+    "logo": "",
+    "description": "Computer processor manufacturer."
+  },
+  {
+    "name": "NVIDIA",
+    "industry": "Semiconductors",
+    "location": "Santa Clara, California",
+    "website": "https://www.nvidia.com",
+    "logo": "",
+    "description": "Graphics and AI computing company."
+  },
+  {
+    "name": "Samsung",
+    "industry": "Electronics",
+    "location": "Seoul, South Korea",
+    "website": "https://www.samsung.com",
+    "logo": "",
+    "description": "Consumer electronics and technology company."
+  },
+  {
+    "name": "Sony",
+    "industry": "Electronics",
+    "location": "Tokyo, Japan",
+    "website": "https://www.sony.com",
+    "logo": "",
+    "description": "Electronics and entertainment company."
+  },
+  {
+    "name": "Accenture",
+    "industry": "Consulting",
+    "location": "Dublin, Ireland",
+    "website": "https://www.accenture.com",
+    "logo": "",
+    "description": "Global consulting and professional services."
+  },
+  {
+    "name": "Capgemini",
+    "industry": "Consulting",
+    "location": "Paris, France",
+    "website": "https://www.capgemini.com",
+    "logo": "",
+    "description": "Technology consulting company."
+  },
+  {
+    "name": "Cognizant",
+    "industry": "Information Technology",
+    "location": "Teaneck, New Jersey",
+    "website": "https://www.cognizant.com",
+    "logo": "",
+    "description": "IT consulting and outsourcing services."
+  },
+  {
+    "name": "Deloitte",
+    "industry": "Consulting",
+    "location": "London, United Kingdom",
+    "website": "https://www.deloitte.com",
+    "logo": "",
+    "description": "Professional services network."
+  },
+  {
+    "name": "PwC",
+    "industry": "Consulting",
+    "location": "London, United Kingdom",
+    "website": "https://www.pwc.com",
+    "logo": "",
+    "description": "Audit and consulting services."
+  },
+  {
+    "name": "EY",
+    "industry": "Consulting",
+    "location": "London, United Kingdom",
+    "website": "https://www.ey.com",
+    "logo": "",
+    "description": "Assurance and advisory services."
+  },
+  {
+    "name": "KPMG",
+    "industry": "Consulting",
+    "location": "Amstelveen, Netherlands",
+    "website": "https://www.kpmg.com",
+    "logo": "",
+    "description": "Global professional services network."
+  },
+  {
+    "name": "Flipkart",
+    "industry": "E-Commerce",
+    "location": "Bengaluru, Karnataka",
+    "website": "https://www.flipkart.com",
+    "logo": "",
+    "description": "Indian e-commerce company."
+  },
+  {
+    "name": "Paytm",
+    "industry": "FinTech",
+    "location": "Noida, Uttar Pradesh",
+    "website": "https://paytm.com",
+    "logo": "",
+    "description": "Digital payments and financial services."
+  },
+  {
+    "name": "Razorpay",
+    "industry": "FinTech",
+    "location": "Bengaluru, Karnataka",
+    "website": "https://razorpay.com",
+    "logo": "",
+    "description": "Online payment solutions provider."
+  },
+  {
+    "name": "Zomato",
+    "industry": "Food Technology",
+    "location": "Gurugram, Haryana",
+    "website": "https://www.zomato.com",
+    "logo": "",
+    "description": "Food delivery and restaurant platform."
+  },
+  {
+    "name": "Swiggy",
+    "industry": "Food Technology",
+    "location": "Bengaluru, Karnataka",
+    "website": "https://www.swiggy.com",
+    "logo": "",
+    "description": "Online food delivery platform."
+  },
+  {
+    "name": "Reliance Industries",
+    "industry": "Conglomerate",
+    "location": "Mumbai, Maharashtra",
+    "website": "https://www.ril.com",
+    "logo": "",
+    "description": "Diversified business conglomerate."
+  },
+  {
+    "name": "Adani Group",
+    "industry": "Infrastructure",
+    "location": "Ahmedabad, Gujarat",
+    "website": "https://www.adani.com",
+    "logo": "",
+    "description": "Infrastructure and energy company."
+  },
+  {
+    "name": "Mahindra Group",
+    "industry": "Automobile",
+    "location": "Mumbai, Maharashtra",
+    "website": "https://www.mahindra.com",
+    "logo": "",
+    "description": "Automotive and industrial company."
+  },
+  {
+    "name": "Tata Motors",
+    "industry": "Automobile",
+    "location": "Mumbai, Maharashtra",
+    "website": "https://www.tatamotors.com",
+    "logo": "",
+    "description": "Vehicle manufacturing company."
+  },
+  {
+    "name": "Maruti Suzuki",
+    "industry": "Automobile",
+    "location": "New Delhi, India",
+    "website": "https://www.marutisuzuki.com",
+    "logo": "",
+    "description": "Passenger vehicle manufacturer."
+  },
+  {
+    "name": "BYJU'S",
+    "industry": "Education Technology",
+    "location": "Bengaluru, Karnataka",
+    "website": "https://byjus.com",
+    "logo": "",
+    "description": "Online learning platform."
+  },
+  {
+    "name": "Unacademy",
+    "industry": "Education Technology",
+    "location": "Bengaluru, Karnataka",
+    "website": "https://unacademy.com",
+    "logo": "",
+    "description": "Educational learning platform."
+  },
+  {
+    "name": "Freshworks",
+    "industry": "Software",
+    "location": "Chennai, Tamil Nadu",
+    "website": "https://www.freshworks.com",
+    "logo": "",
+    "description": "Customer engagement software company."
+  },
+  {
+    "name": "Zoho",
+    "industry": "Software",
+    "location": "Chennai, Tamil Nadu",
+    "website": "https://www.zoho.com",
+    "logo": "",
+    "description": "Cloud-based business software company."
+  },
+  {
+    "name": "Atlassian",
+    "industry": "Software",
+    "location": "Sydney, Australia",
+    "website": "https://www.atlassian.com",
+    "logo": "",
+    "description": "Collaboration software company."
+  },
+  {
+    "name": "Slack",
+    "industry": "Software",
+    "location": "San Francisco, California",
+    "website": "https://slack.com",
+    "logo": "",
+    "description": "Business communication platform."
+  },
+  {
+    "name": "Uber",
+    "industry": "Transportation",
+    "location": "San Francisco, California",
+    "website": "https://www.uber.com",
+    "logo": "",
+    "description": "Ride sharing and delivery platform."
+  },
+  {
+    "name": "Airbnb",
+    "industry": "Travel",
+    "location": "San Francisco, California",
+    "website": "https://www.airbnb.com",
+    "logo": "",
+    "description": "Online accommodation marketplace."
+  },
+  {
+    "name": "LinkedIn",
+    "industry": "Professional Networking",
+    "location": "Sunnyvale, California",
+    "website": "https://www.linkedin.com",
+    "logo": "",
+    "description": "Professional networking platform."
+  },
+  {
+    "name": "Salesforce",
+    "industry": "Software",
+    "location": "San Francisco, California",
+    "website": "https://www.salesforce.com",
+    "logo": "",
+    "description": "Customer relationship management software."
+  },
+  {
+    "name": "ServiceNow",
+    "industry": "Software",
+    "location": "Santa Clara, California",
+    "website": "https://www.servicenow.com",
+    "logo": "",
+    "description": "Digital workflow solutions."
+  },
+  {
+    "name": "Siemens",
+    "industry": "Engineering",
+    "location": "Munich, Germany",
+    "website": "https://www.siemens.com",
+    "logo": "",
+    "description": "Industrial manufacturing company."
+  },
+  {
+    "name": "Bosch",
+    "industry": "Engineering",
+    "location": "Stuttgart, Germany",
+    "website": "https://www.bosch.com",
+    "logo": "",
+    "description": "Engineering and technology company."
+  },
+  {
+    "name": "Cisco",
+    "industry": "Networking",
+    "location": "San Jose, California",
+    "website": "https://www.cisco.com",
+    "logo": "",
+    "description": "Networking hardware and software company."
+  },
+  {
+    "name": "HP",
+    "industry": "Technology",
+    "location": "Palo Alto, California",
+    "website": "https://www.hp.com",
+    "logo": "",
+    "description": "Computers and printing technology company."
+  }
+]
